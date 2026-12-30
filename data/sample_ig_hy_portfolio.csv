@@ -1,0 +1,11 @@
+bond_id,issuer,sector,rating,credit_tier,coupon_pct,maturity_date,issue_date,frequency,day_count,notional_usd,clean_price
+AAPL 4.40 05/29,Apple Inc,Technology,AA+,IG,4.40,2029-05-15,2024-05-15,2,30/360,12000000,99.55
+JPM 5.15 03/31,JPMorgan Chase,Financials,A-,IG,5.15,2031-03-15,2021-03-15,2,30/360,14000000,100.40
+MSFT 4.60 09/34,Microsoft Corp,Technology,AAA,IG,4.60,2034-09-15,2024-09-15,2,30/360,10000000,98.35
+VZ 5.45 08/36,Verizon Comm,Telecom,BBB+,IG,5.45,2036-08-15,2026-02-15,2,30/360,12000000,97.80
+ORCL 5.95 11/46,Oracle Corp,Technology,BBB,IG,5.95,2046-11-15,2026-05-15,2,30/360,8000000,96.10
+XOM 5.35 06/55,ExxonMobil Corp,Energy,AA-,IG,5.35,2055-06-15,2025-06-15,2,30/360,10000000,95.40
+F 6.75 02/30,Ford Motor Credit,Autos,BB+,HY,6.75,2030-02-15,2025-02-15,2,30/360,10000000,100.85
+CCL 7.625 04/32,Carnival Corp,Consumer,BB-,HY,7.625,2032-04-15,2024-04-15,2,30/360,9000000,101.20
+THC 7.25 10/34,Tenet Healthcare,Healthcare,B+,HY,7.25,2034-10-15,2024-10-15,2,30/360,8000000,94.60
+SATS 8.50 07/31,EchoStar Corp,Telecom,CCC+,HY,8.50,2031-07-15,2024-07-15,2,30/360,7000000,79.25

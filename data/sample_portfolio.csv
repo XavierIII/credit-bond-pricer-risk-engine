@@ -1,0 +1,11 @@
+bond_id,issuer,sector,rating,credit_tier,coupon_pct,maturity_date,notional_usd,clean_price,frequency,day_count
+AAPL_4.30_27,Apple Inc.,Technology,AA+,IG,4.30,2027-05-15,10000000,99.78,2,30/360
+JPM_5.15_30,JPMorgan Chase,Financials,A-,IG,5.15,2030-03-15,12000000,101.15,2,30/360
+MSFT_4.85_32,Microsoft Corp.,Technology,AAA,IG,4.85,2032-08-15,8000000,100.62,2,30/360
+GS_5.60_35,Goldman Sachs,Financials,BBB+,IG,5.60,2035-04-15,10000000,100.38,2,30/360
+VZ_5.85_42,Verizon Comm.,Telecom,BBB+,IG,5.85,2042-09-15,7000000,98.15,2,30/360
+ORCL_6.25_54,Oracle Corp.,Technology,BBB,IG,6.25,2054-05-15,8000000,101.40,2,30/360
+F_6.75_27,Ford Motor Cr.,Autos,BB+,HY,6.75,2027-11-15,7000000,101.05,2,30/360
+CCL_7.625_29,Carnival Corp.,Consumer,BB-,HY,7.625,2029-09-15,6000000,102.40,2,30/360
+TDG_7.125_32,TransDigm Inc.,Aerospace,B+,HY,7.125,2032-06-15,6000000,99.18,2,30/360
+UAL_8.25_34,United Airlines,Airlines,BB-,HY,8.25,2034-10-15,6000000,103.75,2,30/360
